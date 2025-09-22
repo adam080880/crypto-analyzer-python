@@ -1,0 +1,66 @@
+[
+    {
+        "prediction": "NO TRADE (sinyal lemah / overbought / oversold)",
+        "last_macd": -19.622844372180225,
+        "last_signal": -9.545978190988006,
+        "last_rsi": 11.562714973629966,
+        "long_winrate": 28.205128205128204,
+        "short_winrate": 38.46153846153847
+    },
+    {
+        "prediction": "NO TRADE (sinyal lemah / overbought / oversold)",
+        "last_macd": -149.20679447439034,
+        "last_signal": -54.30461268561356,
+        "last_rsi": 16.091954022988602,
+        "long_winrate": 29.545454545454547,
+        "short_winrate": 41.86046511627907
+    },
+    {
+        "prediction": "NO TRADE (sinyal lemah / overbought / oversold)",
+        "last_macd": -1.427730720837502,
+        "last_signal": -0.6433852409908967,
+        "last_rsi": 6.384976525821642,
+        "long_winrate": 23.076923076923077,
+        "short_winrate": 39.473684210526315
+    },
+    {
+        "prediction": "SHORT (tren turun, RSI sehat)",
+        "last_macd": 0.01621570059467281,
+        "last_signal": 0.023827391752697304,
+        "last_rsi": 44.0099317194289,
+        "long_winrate": 56.75675675675676,
+        "short_winrate": 30.555555555555557
+    },
+    {
+        "prediction": "SHORT (tren turun, RSI sehat)",
+        "last_macd": -0.01259426692412835,
+        "last_signal": -0.0026516573437736514,
+        "last_rsi": 34.11469233989112,
+        "long_winrate": 48.275862068965516,
+        "short_winrate": 42.857142857142854
+    },
+    {
+        "prediction": "NO TRADE (sinyal lemah / overbought / oversold)",
+        "last_macd": 0.0,
+        "last_signal": 0.0,
+        "last_rsi": null,
+        "long_winrate": 0,
+        "short_winrate": 0
+    },
+    {
+        "prediction": "NO TRADE (sinyal lemah / overbought / oversold)",
+        "last_macd": -0.0010583779657867276,
+        "last_signal": -0.00045215688567013147,
+        "last_rsi": 15.949820788530502,
+        "long_winrate": 18.6046511627907,
+        "short_winrate": 33.33333333333333
+    },
+    {
+        "prediction": "NO TRADE (sinyal lemah / overbought / oversold)",
+        "last_macd": -3.0972842027458682,
+        "last_signal": -1.28418799740734,
+        "last_rsi": 15.831397278459946,
+        "long_winrate": 50.0,
+        "short_winrate": 29.03225806451613
+    }
+]

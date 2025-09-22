@@ -1,0 +1,121 @@
+[
+    {
+        "vwap_prediction": "BEARISH BIAS (harga di bawah VWAP, tapi volume normal)",
+        "last_vwap": 4464.443315256537,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 0.0
+    },
+    {
+        "vwap_prediction": "BEARISH BIAS (harga di bawah VWAP, tapi volume normal)",
+        "last_vwap": 115775.64788314821,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 100.0
+    },
+    {
+        "vwap_prediction": "BULLISH BIAS (harga di atas VWAP, tapi volume normal)",
+        "last_vwap": 1.8251613971925549,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 20.0
+    },
+    {
+        "vwap_prediction": "SHORT (harga di bawah VWAP + volume spike)",
+        "last_vwap": 239.2854788139843,
+        "last_vol_spike": true,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 100.0
+    },
+    {
+        "vwap_prediction": "BULLISH BIAS (harga di atas VWAP, tapi volume normal)",
+        "last_vwap": 1.360238438558907,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 100.0,
+        "vwap_short_winrate": 0.0
+    },
+    {
+        "vwap_prediction": "NO TRADE (harga = VWAP)",
+        "last_vwap": null,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0,
+        "vwap_short_winrate": 0
+    },
+    {
+        "vwap_prediction": "BEARISH BIAS (harga di bawah VWAP, tapi volume normal)",
+        "last_vwap": 0.26603278215468257,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 100.0
+    },
+    {
+        "vwap_prediction": "SHORT (harga di bawah VWAP + volume spike)",
+        "last_vwap": 1026.4427351300412,
+        "last_vol_spike": true,
+        "vwap_long_winrate": 66.66666666666666,
+        "vwap_short_winrate": 66.66666666666666
+    },
+    {
+        "vwap_prediction": "BEARISH BIAS (harga di bawah VWAP, tapi volume normal)",
+        "last_vwap": 0.2326103966044033,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 28.57142857142857,
+        "vwap_short_winrate": 16.666666666666664
+    },
+    {
+        "vwap_prediction": "SHORT (harga di bawah VWAP + volume spike)",
+        "last_vwap": 2.9908895790373764,
+        "last_vol_spike": true,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 100.0
+    },
+    {
+        "vwap_prediction": "BEARISH BIAS (harga di bawah VWAP, tapi volume normal)",
+        "last_vwap": 0.007083428291921699,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 33.33333333333333
+    },
+    {
+        "vwap_prediction": "BULLISH BIAS (harga di atas VWAP, tapi volume normal)",
+        "last_vwap": 0.3178085414312622,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 66.66666666666666,
+        "vwap_short_winrate": 0.0
+    },
+    {
+        "vwap_prediction": "BULLISH BIAS (harga di atas VWAP, tapi volume normal)",
+        "last_vwap": 0.09271581526606953,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 20.0,
+        "vwap_short_winrate": 0.0
+    },
+    {
+        "vwap_prediction": "SHORT (harga di bawah VWAP + volume spike)",
+        "last_vwap": 53.98340554985194,
+        "last_vol_spike": true,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 0.0
+    },
+    {
+        "vwap_prediction": "BULLISH BIAS (harga di atas VWAP, tapi volume normal)",
+        "last_vwap": 0.1674135006156064,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 16.666666666666664
+    },
+    {
+        "vwap_prediction": "BEARISH BIAS (harga di bawah VWAP, tapi volume normal)",
+        "last_vwap": 33.736936711782626,
+        "last_vol_spike": false,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 0.0
+    },
+    {
+        "vwap_prediction": "SHORT (harga di bawah VWAP + volume spike)",
+        "last_vwap": 0.010718417649786094,
+        "last_vol_spike": true,
+        "vwap_long_winrate": 0.0,
+        "vwap_short_winrate": 0.0
+    }
+]
